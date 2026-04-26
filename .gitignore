@@ -1,0 +1,7 @@
+# build artifacts already tracked in repo root
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
